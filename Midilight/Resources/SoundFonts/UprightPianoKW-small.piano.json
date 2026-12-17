@@ -1,0 +1,12 @@
+{
+  "id": "upright-piano-kw-small",
+  "name": "Upright Piano KW (Default)",
+  "soundFontFile": "UprightPianoKW-small.sf2",
+  "bankMSB": 121,
+  "bankLSB": 0,
+  "program": 0,
+  "gainDB": 0.0,
+  "author": "Gonzalo & Roberto (FreePats)",
+  "license": "CC0 1.0 Universal (Public Domain)",
+  "description": "Warm, intimate Kawai living-room upright piano sampled for the FreePats project."
+}

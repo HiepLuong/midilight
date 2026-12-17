@@ -1,0 +1,14 @@
+{
+  "id": "piano-cascade",
+  "name": "Piano Cascade",
+  "shaderID": "piano_cascade",
+  "usesFeedback": false,
+  "primaryColor": "#45B8FF",
+  "secondaryColor": "#A875FF",
+  "accentColor": "#FFE699",
+  "feedbackDecay": 0.0,
+  "motionSpeed": 1.0,
+  "audioSensitivity": 0.8,
+  "midiSensitivity": 1.2,
+  "sustainGlow": 0.9
+}

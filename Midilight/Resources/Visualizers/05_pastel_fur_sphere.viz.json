@@ -1,0 +1,14 @@
+{
+  "id": "pastel-fur-sphere",
+  "name": "Pastel Fur Sphere",
+  "shaderID": "pastel_fur_sphere",
+  "usesFeedback": false,
+  "primaryColor": "#6EE7B7",
+  "secondaryColor": "#C084FC",
+  "accentColor": "#FDA4AF",
+  "feedbackDecay": 0.0,
+  "motionSpeed": 0.95,
+  "audioSensitivity": 1.2,
+  "midiSensitivity": 1.0,
+  "sustainGlow": 0.9
+}

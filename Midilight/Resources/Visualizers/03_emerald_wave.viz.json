@@ -1,0 +1,14 @@
+{
+  "id": "emerald-wave",
+  "name": "Emerald Wave Points",
+  "shaderID": "emerald_wave",
+  "usesFeedback": false,
+  "primaryColor": "#10B981",
+  "secondaryColor": "#6EE7B7",
+  "accentColor": "#D1FAE5",
+  "feedbackDecay": 0.0,
+  "motionSpeed": 1.0,
+  "audioSensitivity": 1.15,
+  "midiSensitivity": 0.95,
+  "sustainGlow": 0.8
+}

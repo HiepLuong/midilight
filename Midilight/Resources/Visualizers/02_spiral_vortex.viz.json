@@ -1,0 +1,14 @@
+{
+  "id": "spiral-vortex",
+  "name": "Spiral Dot Vortex",
+  "shaderID": "spiral_vortex",
+  "usesFeedback": false,
+  "primaryColor": "#4D7C0F",
+  "secondaryColor": "#EAB308",
+  "accentColor": "#FEF9C3",
+  "feedbackDecay": 0.0,
+  "motionSpeed": 1.0,
+  "audioSensitivity": 1.2,
+  "midiSensitivity": 1.0,
+  "sustainGlow": 0.85
+}

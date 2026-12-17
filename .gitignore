@@ -1,0 +1,21 @@
+# macOS & Xcode
+.DS_Store
+*.xcuserdata
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
+build/
+*.dmg
+*.pkg
+*.xcarchive
+*.ipa
+
+# Local planning docs (kept on disk, excluded from repo)
+docs/prompt.md
+
+# SwiftPM / Misc
+.swiftpm/
+.build/
+*.swp
+*~

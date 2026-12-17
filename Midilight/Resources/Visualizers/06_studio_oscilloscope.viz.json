@@ -1,0 +1,14 @@
+{
+  "id": "studio-oscilloscope",
+  "name": "Studio Oscilloscope",
+  "shaderID": "studio_oscilloscope",
+  "usesFeedback": true,
+  "primaryColor": "#FFC247",
+  "secondaryColor": "#F59E0B",
+  "accentColor": "#FFF3C4",
+  "feedbackDecay": 0.72,
+  "motionSpeed": 1.0,
+  "audioSensitivity": 1.1,
+  "midiSensitivity": 0.8,
+  "sustainGlow": 0.5
+}

@@ -1,0 +1,618 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		13F05BA839A6A4F364432FD3 /* SpectrumAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 842B50DA0DE4F0E2E9C297F7 /* SpectrumAnalyzer.swift */; };
+		1FB8844CE338CCA9B20B6C7A /* MidilightApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFAED058D18913174A2AAD85 /* MidilightApp.swift */; };
+		29D7816AD835D59E3CE91366 /* MetalVisualizerRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD63488810B432DECAE978A4 /* MetalVisualizerRenderer.swift */; };
+		2FF9630978196CA55E291922 /* BuiltInVisualizers.metal in Sources */ = {isa = PBXBuildFile; fileRef = E55479F4443D69F8823B6D76 /* BuiltInVisualizers.metal */; };
+		33BAB649CFD7CAA044A9FDAB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C46085674B193991D2222311 /* Assets.xcassets */; };
+		3868F629B23158620E48C36D /* PresetModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA630AEEDB646BD37168D358 /* PresetModels.swift */; };
+		48471690639AB522C3CC137E /* AssetRegistryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCE4242F05AA4CED2136ABC6 /* AssetRegistryTests.swift */; };
+		4FF145F38C3C2C7A6CCEB657 /* PlaylistModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 279F64BE78F1686DD5EA4077 /* PlaylistModels.swift */; };
+		5234634D4B46DBE7A60EA807 /* Resources in Resources */ = {isa = PBXBuildFile; fileRef = D1D25C07BCD8BBA4A142A21F /* Resources */; };
+		540BA813D853F74B76D17607 /* AudioRingBuffer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B8DC02DF3B2EEC696DE9B09 /* AudioRingBuffer.swift */; };
+		5A058D65C34C89993E8BA6C0 /* AudioEngineManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33286537616426394671DD45 /* AudioEngineManager.swift */; };
+		67D9B3309D6DB27EFBAA9D5A /* MIDITrackData.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6AF6141CFA7D197E8953E19 /* MIDITrackData.swift */; };
+		68590242116911C3E25425AB /* SynthEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BD2D46126A8EB1C9A01FE04 /* SynthEngine.swift */; };
+		8298338DC3E78B4C6CBF8FBE /* MIDIStateBuffer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1F803B7ACCBC953D30FC0DB /* MIDIStateBuffer.swift */; };
+		8A1D61326205F128D862614D /* TopOverlayBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9661A8818C9629C2B550036 /* TopOverlayBar.swift */; };
+		914CDCCF88B2300356303DA8 /* MIDIPlaybackScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6820AC6CFE0D97979521AFC /* MIDIPlaybackScheduler.swift */; };
+		9259D1303AEEAC219295716F /* AboutLicensesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04F16967F9B0839CB65E9168 /* AboutLicensesView.swift */; };
+		9426ED82A6404CF6787CDCAF /* VisualizerUniforms.swift in Sources */ = {isa = PBXBuildFile; fileRef = 974D2C11C6E4B48EDFBA538B /* VisualizerUniforms.swift */; };
+		965C9EF693FB4D34B5B8BC4D /* MainWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C325B8885F32983F2057B391 /* MainWindowView.swift */; };
+		9DF1031D2BE99594F4768C48 /* MIDIFileParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A80F454981FE6DF6797FB842 /* MIDIFileParser.swift */; };
+		A6BB890206AE65864B3E8676 /* MidilightBootstrapTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D130C8CB1A298D19A95222C /* MidilightBootstrapTests.swift */; };
+		A7F5B59CD9B85E1369D8EAC0 /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5564DD91083D4C21EF646869 /* AppCoordinator.swift */; };
+		B9BB4DBE3E5CE6774DBE7792 /* NowPlayingController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D0C0A1ECB6CE677A2F97EE3 /* NowPlayingController.swift */; };
+		BB3ED8771B3F1B84186E7BD3 /* PresetStudioSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CCD27CE04B871B18A72367D /* PresetStudioSheet.swift */; };
+		C6A77B09A5B58065F02F6C36 /* MIDIFileParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F587A43C4BB985033B5D42CB /* MIDIFileParserTests.swift */; };
+		D4B1B0C068FA4EB3E4F729B6 /* PlaylistStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDF3CA33DB232CC20F231FCD /* PlaylistStore.swift */; };
+		DB17DD4FF47B27B764AE16F8 /* AssetRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C8B0ECD7DC7E54F32B5C587 /* AssetRegistry.swift */; };
+		DCFEE593461B6E8BC6226BCD /* TelemetryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB2D648FC3C855E3A2F678C9 /* TelemetryTests.swift */; };
+		E7E9376976A256264FBD7785 /* TransportBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 443143D764B10F030E9CCD28 /* TransportBarView.swift */; };
+		F80B4705E7A9782EF1B2F29F /* PlaylistStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5164CA118E4589BD4AE8B1FA /* PlaylistStoreTests.swift */; };
+		F8BE93F14C61D7BA85098C75 /* VisualizerContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9531D94A2A419141965108B0 /* VisualizerContainerView.swift */; };
+		FC954213316EAD03756D24A5 /* PlaylistPaneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B744A0C93089FE2933D4D66F /* PlaylistPaneView.swift */; };
+		FDF5663F1B5388018CFF123D /* SoundFontManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB7045ECE856A013128D6A15 /* SoundFontManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		78B7865EBF7300F7366AE8D7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D27528B38AA0D47165F0756C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0210BA1C3CF7FD3F05921FB4;
+			remoteInfo = Midilight;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		038B381E07869AEA11977B73 /* MidilightTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MidilightTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		04F16967F9B0839CB65E9168 /* AboutLicensesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutLicensesView.swift; sourceTree = "<group>"; };
+		0D0C0A1ECB6CE677A2F97EE3 /* NowPlayingController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowPlayingController.swift; sourceTree = "<group>"; };
+		1B8DC02DF3B2EEC696DE9B09 /* AudioRingBuffer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioRingBuffer.swift; sourceTree = "<group>"; };
+		1F96C18DDE9AE2C2E44351E4 /* Midilight-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Midilight-Bridging-Header.h"; sourceTree = "<group>"; };
+		279F64BE78F1686DD5EA4077 /* PlaylistModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylistModels.swift; sourceTree = "<group>"; };
+		33286537616426394671DD45 /* AudioEngineManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioEngineManager.swift; sourceTree = "<group>"; };
+		3D130C8CB1A298D19A95222C /* MidilightBootstrapTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MidilightBootstrapTests.swift; sourceTree = "<group>"; };
+		443143D764B10F030E9CCD28 /* TransportBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransportBarView.swift; sourceTree = "<group>"; };
+		48B72060E4C386F1F5137CA8 /* Midilight.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Midilight.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5164CA118E4589BD4AE8B1FA /* PlaylistStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylistStoreTests.swift; sourceTree = "<group>"; };
+		5564DD91083D4C21EF646869 /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+		5C8B0ECD7DC7E54F32B5C587 /* AssetRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetRegistry.swift; sourceTree = "<group>"; };
+		6CCD27CE04B871B18A72367D /* PresetStudioSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetStudioSheet.swift; sourceTree = "<group>"; };
+		7BD2D46126A8EB1C9A01FE04 /* SynthEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SynthEngine.swift; sourceTree = "<group>"; };
+		842B50DA0DE4F0E2E9C297F7 /* SpectrumAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpectrumAnalyzer.swift; sourceTree = "<group>"; };
+		9531D94A2A419141965108B0 /* VisualizerContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisualizerContainerView.swift; sourceTree = "<group>"; };
+		974D2C11C6E4B48EDFBA538B /* VisualizerUniforms.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisualizerUniforms.swift; sourceTree = "<group>"; };
+		A6820AC6CFE0D97979521AFC /* MIDIPlaybackScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDIPlaybackScheduler.swift; sourceTree = "<group>"; };
+		A6AF6141CFA7D197E8953E19 /* MIDITrackData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDITrackData.swift; sourceTree = "<group>"; };
+		A80F454981FE6DF6797FB842 /* MIDIFileParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDIFileParser.swift; sourceTree = "<group>"; };
+		AB2D648FC3C855E3A2F678C9 /* TelemetryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelemetryTests.swift; sourceTree = "<group>"; };
+		B744A0C93089FE2933D4D66F /* PlaylistPaneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylistPaneView.swift; sourceTree = "<group>"; };
+		C325B8885F32983F2057B391 /* MainWindowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainWindowView.swift; sourceTree = "<group>"; };
+		C46085674B193991D2222311 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CB7045ECE856A013128D6A15 /* SoundFontManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundFontManager.swift; sourceTree = "<group>"; };
+		CCE4242F05AA4CED2136ABC6 /* AssetRegistryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetRegistryTests.swift; sourceTree = "<group>"; };
+		CD63488810B432DECAE978A4 /* MetalVisualizerRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetalVisualizerRenderer.swift; sourceTree = "<group>"; };
+		CFAED058D18913174A2AAD85 /* MidilightApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MidilightApp.swift; sourceTree = "<group>"; };
+		D1D25C07BCD8BBA4A142A21F /* Resources */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Resources; path = Midilight/Resources; sourceTree = SOURCE_ROOT; };
+		DDF3CA33DB232CC20F231FCD /* PlaylistStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylistStore.swift; sourceTree = "<group>"; };
+		E55479F4443D69F8823B6D76 /* BuiltInVisualizers.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = BuiltInVisualizers.metal; sourceTree = "<group>"; };
+		F1F803B7ACCBC953D30FC0DB /* MIDIStateBuffer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDIStateBuffer.swift; sourceTree = "<group>"; };
+		F587A43C4BB985033B5D42CB /* MIDIFileParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDIFileParserTests.swift; sourceTree = "<group>"; };
+		F9661A8818C9629C2B550036 /* TopOverlayBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopOverlayBar.swift; sourceTree = "<group>"; };
+		FA630AEEDB646BD37168D358 /* PresetModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetModels.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1029497F0655AC685A5E1331 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				04F16967F9B0839CB65E9168 /* AboutLicensesView.swift */,
+				C325B8885F32983F2057B391 /* MainWindowView.swift */,
+				B744A0C93089FE2933D4D66F /* PlaylistPaneView.swift */,
+				6CCD27CE04B871B18A72367D /* PresetStudioSheet.swift */,
+				F9661A8818C9629C2B550036 /* TopOverlayBar.swift */,
+				443143D764B10F030E9CCD28 /* TransportBarView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		1D67425C7198EAF94E6A5766 /* Shaders */ = {
+			isa = PBXGroup;
+			children = (
+				E55479F4443D69F8823B6D76 /* BuiltInVisualizers.metal */,
+			);
+			path = Shaders;
+			sourceTree = "<group>";
+		};
+		22D51B49A0D16A27B82491E6 = {
+			isa = PBXGroup;
+			children = (
+				D1D25C07BCD8BBA4A142A21F /* Resources */,
+				301F0B40B66B2990CDDD7FBD /* Midilight */,
+				C0AF915916DCD76827A5D784 /* MidilightTests */,
+				93C7904ECD8012FEE87C5BC7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2CBDFD9C449D8602224B2881 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A6AF6141CFA7D197E8953E19 /* MIDITrackData.swift */,
+				279F64BE78F1686DD5EA4077 /* PlaylistModels.swift */,
+				FA630AEEDB646BD37168D358 /* PresetModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		301F0B40B66B2990CDDD7FBD /* Midilight */ = {
+			isa = PBXGroup;
+			children = (
+				C46085674B193991D2222311 /* Assets.xcassets */,
+				73B517A448C0B17B289A2ED0 /* App */,
+				3E6074B64BDA037CF725443C /* Audio */,
+				AF5F874106E0D3BC6F73812F /* MediaControls */,
+				2CBDFD9C449D8602224B2881 /* Models */,
+				506AD97C717660F51C62C4E2 /* Persistence */,
+				74C7EA9F288E4261CD2822C4 /* Telemetry */,
+				1029497F0655AC685A5E1331 /* Views */,
+				FE452DAAAD4D6E7840BBE4AD /* Visualizer */,
+			);
+			path = Midilight;
+			sourceTree = "<group>";
+		};
+		3E6074B64BDA037CF725443C /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				33286537616426394671DD45 /* AudioEngineManager.swift */,
+				1B8DC02DF3B2EEC696DE9B09 /* AudioRingBuffer.swift */,
+				A80F454981FE6DF6797FB842 /* MIDIFileParser.swift */,
+				1F96C18DDE9AE2C2E44351E4 /* Midilight-Bridging-Header.h */,
+				A6820AC6CFE0D97979521AFC /* MIDIPlaybackScheduler.swift */,
+				7BD2D46126A8EB1C9A01FE04 /* SynthEngine.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		506AD97C717660F51C62C4E2 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				5C8B0ECD7DC7E54F32B5C587 /* AssetRegistry.swift */,
+				DDF3CA33DB232CC20F231FCD /* PlaylistStore.swift */,
+				CB7045ECE856A013128D6A15 /* SoundFontManager.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		73B517A448C0B17B289A2ED0 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				5564DD91083D4C21EF646869 /* AppCoordinator.swift */,
+				CFAED058D18913174A2AAD85 /* MidilightApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		74C7EA9F288E4261CD2822C4 /* Telemetry */ = {
+			isa = PBXGroup;
+			children = (
+				F1F803B7ACCBC953D30FC0DB /* MIDIStateBuffer.swift */,
+				842B50DA0DE4F0E2E9C297F7 /* SpectrumAnalyzer.swift */,
+			);
+			path = Telemetry;
+			sourceTree = "<group>";
+		};
+		93C7904ECD8012FEE87C5BC7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				48B72060E4C386F1F5137CA8 /* Midilight.app */,
+				038B381E07869AEA11977B73 /* MidilightTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AF5F874106E0D3BC6F73812F /* MediaControls */ = {
+			isa = PBXGroup;
+			children = (
+				0D0C0A1ECB6CE677A2F97EE3 /* NowPlayingController.swift */,
+			);
+			path = MediaControls;
+			sourceTree = "<group>";
+		};
+		C0AF915916DCD76827A5D784 /* MidilightTests */ = {
+			isa = PBXGroup;
+			children = (
+				CCE4242F05AA4CED2136ABC6 /* AssetRegistryTests.swift */,
+				F587A43C4BB985033B5D42CB /* MIDIFileParserTests.swift */,
+				3D130C8CB1A298D19A95222C /* MidilightBootstrapTests.swift */,
+				5164CA118E4589BD4AE8B1FA /* PlaylistStoreTests.swift */,
+				AB2D648FC3C855E3A2F678C9 /* TelemetryTests.swift */,
+			);
+			path = MidilightTests;
+			sourceTree = "<group>";
+		};
+		FE452DAAAD4D6E7840BBE4AD /* Visualizer */ = {
+			isa = PBXGroup;
+			children = (
+				CD63488810B432DECAE978A4 /* MetalVisualizerRenderer.swift */,
+				9531D94A2A419141965108B0 /* VisualizerContainerView.swift */,
+				974D2C11C6E4B48EDFBA538B /* VisualizerUniforms.swift */,
+				1D67425C7198EAF94E6A5766 /* Shaders */,
+			);
+			path = Visualizer;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0210BA1C3CF7FD3F05921FB4 /* Midilight */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6F2185CE97D014EDF6E67BD9 /* Build configuration list for PBXNativeTarget "Midilight" */;
+			buildPhases = (
+				1C51A36E139BBD60B3DC68D1 /* Sources */,
+				00F0A9168D523556E890948D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Midilight;
+			packageProductDependencies = (
+			);
+			productName = Midilight;
+			productReference = 48B72060E4C386F1F5137CA8 /* Midilight.app */;
+			productType = "com.apple.product-type.application";
+		};
+		63DC8B030136CF6BAA9CB445 /* MidilightTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 01437750AF2F078BC1E2FCF1 /* Build configuration list for PBXNativeTarget "MidilightTests" */;
+			buildPhases = (
+				9A8A335CB7A4D3C0FABD6635 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				160B11628A6AA7911377EADB /* PBXTargetDependency */,
+			);
+			name = MidilightTests;
+			packageProductDependencies = (
+			);
+			productName = MidilightTests;
+			productReference = 038B381E07869AEA11977B73 /* MidilightTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D27528B38AA0D47165F0756C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					0210BA1C3CF7FD3F05921FB4 = {
+						ProvisioningStyle = Automatic;
+					};
+					63DC8B030136CF6BAA9CB445 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = A10C206AD8A9462B963C95DF /* Build configuration list for PBXProject "Midilight" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 22D51B49A0D16A27B82491E6;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 93C7904ECD8012FEE87C5BC7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0210BA1C3CF7FD3F05921FB4 /* Midilight */,
+				63DC8B030136CF6BAA9CB445 /* MidilightTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00F0A9168D523556E890948D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				33BAB649CFD7CAA044A9FDAB /* Assets.xcassets in Resources */,
+				5234634D4B46DBE7A60EA807 /* Resources in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1C51A36E139BBD60B3DC68D1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9259D1303AEEAC219295716F /* AboutLicensesView.swift in Sources */,
+				A7F5B59CD9B85E1369D8EAC0 /* AppCoordinator.swift in Sources */,
+				DB17DD4FF47B27B764AE16F8 /* AssetRegistry.swift in Sources */,
+				5A058D65C34C89993E8BA6C0 /* AudioEngineManager.swift in Sources */,
+				540BA813D853F74B76D17607 /* AudioRingBuffer.swift in Sources */,
+				2FF9630978196CA55E291922 /* BuiltInVisualizers.metal in Sources */,
+				9DF1031D2BE99594F4768C48 /* MIDIFileParser.swift in Sources */,
+				914CDCCF88B2300356303DA8 /* MIDIPlaybackScheduler.swift in Sources */,
+				8298338DC3E78B4C6CBF8FBE /* MIDIStateBuffer.swift in Sources */,
+				67D9B3309D6DB27EFBAA9D5A /* MIDITrackData.swift in Sources */,
+				965C9EF693FB4D34B5B8BC4D /* MainWindowView.swift in Sources */,
+				29D7816AD835D59E3CE91366 /* MetalVisualizerRenderer.swift in Sources */,
+				1FB8844CE338CCA9B20B6C7A /* MidilightApp.swift in Sources */,
+				B9BB4DBE3E5CE6774DBE7792 /* NowPlayingController.swift in Sources */,
+				4FF145F38C3C2C7A6CCEB657 /* PlaylistModels.swift in Sources */,
+				FC954213316EAD03756D24A5 /* PlaylistPaneView.swift in Sources */,
+				D4B1B0C068FA4EB3E4F729B6 /* PlaylistStore.swift in Sources */,
+				3868F629B23158620E48C36D /* PresetModels.swift in Sources */,
+				BB3ED8771B3F1B84186E7BD3 /* PresetStudioSheet.swift in Sources */,
+				FDF5663F1B5388018CFF123D /* SoundFontManager.swift in Sources */,
+				13F05BA839A6A4F364432FD3 /* SpectrumAnalyzer.swift in Sources */,
+				68590242116911C3E25425AB /* SynthEngine.swift in Sources */,
+				8A1D61326205F128D862614D /* TopOverlayBar.swift in Sources */,
+				E7E9376976A256264FBD7785 /* TransportBarView.swift in Sources */,
+				F8BE93F14C61D7BA85098C75 /* VisualizerContainerView.swift in Sources */,
+				9426ED82A6404CF6787CDCAF /* VisualizerUniforms.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9A8A335CB7A4D3C0FABD6635 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				48471690639AB522C3CC137E /* AssetRegistryTests.swift in Sources */,
+				C6A77B09A5B58065F02F6C36 /* MIDIFileParserTests.swift in Sources */,
+				A6BB890206AE65864B3E8676 /* MidilightBootstrapTests.swift in Sources */,
+				F80B4705E7A9782EF1B2F29F /* PlaylistStoreTests.swift in Sources */,
+				DCFEE593461B6E8BC6226BCD /* TelemetryTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		160B11628A6AA7911377EADB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0210BA1C3CF7FD3F05921FB4 /* Midilight */;
+			targetProxy = 78B7865EBF7300F7366AE8D7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		01D58BA503D9D32F759B1919 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.midilight.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Midilight.app/Contents/MacOS/Midilight";
+			};
+			name = Debug;
+		};
+		097A88521409E339CD4C6492 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Midilight/Midilight.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Midilight/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MTL_ENABLE_DEBUG_INFO = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = com.midilight.app;
+				PRODUCT_NAME = Midilight;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = "Midilight/Audio/Midilight-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4791CFE5CBF3CAAFC660FC52 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.midilight.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Midilight.app/Contents/MacOS/Midilight";
+			};
+			name = Release;
+		};
+		72736A2F58D5F09436EFCC9E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "arm64 x86_64";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		ED78F039890CCC0B2854918F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "arm64 x86_64";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		EE4FD64857B2B704D45FAD5F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Midilight/Midilight.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Midilight/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MTL_ENABLE_DEBUG_INFO = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = com.midilight.app;
+				PRODUCT_NAME = Midilight;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OBJC_BRIDGING_HEADER = "Midilight/Audio/Midilight-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		01437750AF2F078BC1E2FCF1 /* Build configuration list for PBXNativeTarget "MidilightTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				01D58BA503D9D32F759B1919 /* Debug */,
+				4791CFE5CBF3CAAFC660FC52 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6F2185CE97D014EDF6E67BD9 /* Build configuration list for PBXNativeTarget "Midilight" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				097A88521409E339CD4C6492 /* Debug */,
+				EE4FD64857B2B704D45FAD5F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A10C206AD8A9462B963C95DF /* Build configuration list for PBXProject "Midilight" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED78F039890CCC0B2854918F /* Debug */,
+				72736A2F58D5F09436EFCC9E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D27528B38AA0D47165F0756C /* Project object */;
+}

@@ -1,0 +1,14 @@
+{
+  "id": "radial-spectrum",
+  "name": "Radial Segmented Spectrum",
+  "shaderID": "radial_spectrum",
+  "usesFeedback": false,
+  "primaryColor": "#22D3EE",
+  "secondaryColor": "#F472B6",
+  "accentColor": "#FFFFFF",
+  "feedbackDecay": 0.0,
+  "motionSpeed": 1.0,
+  "audioSensitivity": 1.2,
+  "midiSensitivity": 0.9,
+  "sustainGlow": 0.7
+}

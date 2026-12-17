@@ -1,0 +1,8 @@
+{
+  "id": "concert-sparkle",
+  "name": "Shimmering Air & Hall",
+  "warmthDB": 3.5,
+  "brightnessDB": 7.0,
+  "reverbOffset": 25.0,
+  "outputTrimDB": 0.5
+}
